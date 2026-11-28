@@ -1,0 +1,11 @@
+[
+  {
+    "coordinate": "org.hexcasting.addons.fixture:hexcellular:1.1.1+26.3.1.sha256-c97e3f5ac31671a7cb2e4437f12e424ef648309bec1c208e8d79d2bce06a8e54",
+    "path": "org/hexcasting/addons/fixture/hexcellular/1.1.1+26.3.1.sha256-c97e3f5ac31671a7cb2e4437f12e424ef648309bec1c208e8d79d2bce06a8e54/hexcellular-1.1.1+26.3.1.sha256-c97e3f5ac31671a7cb2e4437f12e424ef648309bec1c208e8d79d2bce06a8e54.jar",
+    "sha256": "c97e3f5ac31671a7cb2e4437f12e424ef648309bec1c208e8d79d2bce06a8e54",
+    "scope": "hexoverpowered-runtime",
+    "runtimeName": "hexcellular-1.1.1+26.3.1.jar",
+    "runtimeFlag": "hexcellularIntegration",
+    "runtimeFlagPresence": true
+  }
+]

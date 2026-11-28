@@ -1,0 +1,23 @@
+[
+  {
+    "scope": "pinned-base",
+    "coordinate": "at.petrak.hexcasting:hexcasting:1.0.0-dev.551b2deca384",
+    "path": "at/petrak/hexcasting/hexcasting/1.0.0-dev.551b2deca384/hexcasting-1.0.0-dev.551b2deca384.jar",
+    "sha256": "551b2deca384a831e313b2edeb4b32c225855ae9ed24adde4951932311bdc91f"
+  },
+  {
+    "scope": "pinned-base",
+    "coordinate": "at.petrak.hexcasting:hexcasting:1.0.0-dev.551b2deca384",
+    "path": "at/petrak/hexcasting/hexcasting/1.0.0-dev.551b2deca384/hexcasting-1.0.0-dev.551b2deca384.pom",
+    "sha256": "0c715be5e90ca42a64c26230c53e548bbabe56832ed2cfca5aea934956088dba"
+  },
+  {
+    "coordinate": "org.hexcasting.addons.fixture:hexcellular:1.1.1+26.3.1.sha256-c97e3f5ac31671a7cb2e4437f12e424ef648309bec1c208e8d79d2bce06a8e54",
+    "path": "org/hexcasting/addons/fixture/hexcellular/1.1.1+26.3.1.sha256-c97e3f5ac31671a7cb2e4437f12e424ef648309bec1c208e8d79d2bce06a8e54/hexcellular-1.1.1+26.3.1.sha256-c97e3f5ac31671a7cb2e4437f12e424ef648309bec1c208e8d79d2bce06a8e54.jar",
+    "sha256": "c97e3f5ac31671a7cb2e4437f12e424ef648309bec1c208e8d79d2bce06a8e54",
+    "scope": "hexoverpowered-runtime",
+    "runtimeName": "hexcellular-1.1.1+26.3.1.jar",
+    "runtimeFlag": "hexcellularIntegration",
+    "runtimeFlagPresence": true
+  }
+]

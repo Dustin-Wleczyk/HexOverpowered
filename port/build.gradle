@@ -1,0 +1,38 @@
+plugins { id 'hex.acceptance' }
+version='0.12.3+26.3.1'
+apply from: rootProject.file('gradle/production-provider-lock.gradle')
+// Retained adapters require independently verified native consumer APIs before compilation.
+sourceSets {
+ hexal; hexparse; mekanism; kubejs
+ [hexal,hexparse,mekanism,kubejs].each { adapter ->
+  adapter.compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath
+  adapter.runtimeClasspath += sourceSets.main.output + sourceSets.main.runtimeClasspath
+ }
+}
+// The complete old Wisp-containing action is reference source, not a second core action.
+sourceSets.hexal.kotlin.exclude '**/*.upstream.kt' 
+
+evaluationDependsOn('common')
+def commonSources = project('common').sourceSets.main
+sourceSets.main {
+    java.setSrcDirs(['neoforge/src/main/java'])
+    kotlin.setSrcDirs(['neoforge/src/main/java'])
+    resources.setSrcDirs(['common/src/main/resources', 'neoforge/src/main/resources'])
+}
+tasks.named('compileKotlin') {
+    compilerOptions.moduleName = 'hexoverpowered-platform'
+    source(sourceSets.main.java)
+}
+dependencies {
+    compileOnly project('common')
+}
+neoForge.mods.named('hexoverpowered') { sourceSet commonSources }
+tasks.named('jar', Jar) {
+    from commonSources.output.classesDirs
+    duplicatesStrategy = DuplicatesStrategy.FAIL
+}
+tasks.named('runAcceptanceServer') {
+    classpathProvider.setFrom(configurations.runtimeClasspath)
+}
+
+apply from: rootProject.file('gradle/guide-overlay.gradle')
