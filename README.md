@@ -1,6 +1,6 @@
 # HexOverpowered for NeoForge 26.3
 
-**Unofficial port for Minecraft 26.3, NeoForge 26.3.0.98 and Java 25.** All credit for the original project goes to its original owners, authors and credited contributors. [Original project](https://github.com/YukkuriC/HexOverpowered) · [Pinned source and original notices](https://github.com/YukkuriC/HexOverpowered/tree/e25267151b05424a8ea559e4e5abf9cc71d11f78)
+**Unofficial port for Minecraft 26.3, NeoForge 26.3.0.98 through 26.3.0.102 and Java 25.** All credit for the original project goes to its original owners, authors and credited contributors. [Original project](https://github.com/YukkuriC/HexOverpowered) · [Pinned source and original notices](https://github.com/YukkuriC/HexOverpowered/tree/e25267151b05424a8ea559e4e5abf9cc71d11f78)
 
 Please do not open pull requests on this fork. Send proposed changes for the original project to its maintainers under their contribution rules. Report problems specific to the NeoForge 26.3 port in this fork’s issue tracker when enabled. See the original material below for its authors, artist, translation, and contributor credits and relative asset links. Recorded attribution: YukkuriC (2025)
 
@@ -15,7 +15,7 @@ cd port
 ./gradlew "-PhexLocalMaven=${HEXPORT_MAVEN:?Set HEXPORT_MAVEN to the extracted maven directory}" :jar
 ```
 
-In Windows PowerShell, run `cd port` followed by `.\gradlew.bat "-PhexLocalMaven=$env:HEXPORT_MAVEN" :jar`. The gameplay JAR appears in `port/build/libs/` relative to the repository root. Copy that JAR and its required mods into a fresh NeoForge 26.3.0.98 profile’s `mods/` directory.
+In Windows PowerShell, run `cd port` followed by `.\gradlew.bat "-PhexLocalMaven=$env:HEXPORT_MAVEN" :jar`. The gameplay JAR appears in `port/build/libs/` relative to the repository root. Copy that JAR and its required mods into a fresh NeoForge 26.3.0.98 through 26.3.0.102 profile’s `mods/` directory.
 
 ### Required runtime dependencies
 
@@ -28,8 +28,8 @@ Hexal
 
 ### Pinned local build and verification inputs
 
-- `at.petrak.hexcasting:hexcasting:1.0.0-dev.551b2deca384` (pinned-base)
-- `org.hexcasting.addons.fixture:hexcellular:1.1.1+26.3.1.sha256-c97e3f5ac31671a7cb2e4437f12e424ef648309bec1c208e8d79d2bce06a8e54` (hexoverpowered-runtime)
+- `at.petrak.hexcasting:hexcasting:1.0.0+26.3.r34.e4eb6b46ee9b` (pinned-base)
+- `org.hexcasting.addons.fixture:hexcellular:1.1.1+26.3.1.r34.c39c99c4d43a` (hexoverpowered-runtime)
 
 ## Notices
 
@@ -110,3 +110,9 @@ _note 2: features which are controlled by `hexoverpowered-mixin.ini` rather than
 
 - Mekanism interop
     - use MekaSuit's battery as media provider
+
+The optional Nexus adapter compiles against `org.hexcasting.addons.integration:hexal-nexus:0.3.1+26.3.1.r34.568681200796`. Build the matching Hexal source independently and stage that artifact using the locked Maven paths.
+
+## Build inputs from public sources
+
+To prepare the locked dependencies from public sources, use the [Hex Casting bootstrap](https://github.com/Dustin-Wleczyk/HexMod/blob/neoforge-26.3/port/README.md#build-from-source) with this port and its producer checkouts. Pass its Maven directory to the documented wrapper command.

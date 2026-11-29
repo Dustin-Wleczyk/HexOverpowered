@@ -13,7 +13,7 @@ public class HexOverpowered {
     public HexOverpowered() {
         INSTANCE = this;
         // common init
-        for (String id : new String[]{"hexal","hexparse","mekanism","kubejs"}) if(net.neoforged.fml.ModList.get().isLoaded(id)) LOGGER.warn("HexOverpowered {} adapter retained but not yet qualified for26.3",id);
+        for (String id : new String[]{"hexparse","mekanism","kubejs"}) if(net.neoforged.fml.ModList.get().isLoaded(id)) LOGGER.warn("HexOverpowered {} adapter retained but not yet qualified for26.3",id);
     }
 
     public static final String MOD_ID = "hexoverpowered";
