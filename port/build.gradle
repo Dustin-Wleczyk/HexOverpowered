@@ -25,6 +25,7 @@ tasks.named('compileKotlin') {
 }
 dependencies {
     compileOnly project('common')
+    compileOnly 'org.hexcasting.addons.integration:hexal-nexus:0.3.1+26.3.1.r34.568681200796'
 }
 neoForge.mods.named('hexoverpowered') { sourceSet commonSources }
 tasks.named('jar', Jar) {

@@ -10,7 +10,7 @@ description='''Configurable casting, personal media and mind-environment extensi
 [[dependencies.hexoverpowered]]
 modId="neoforge"
 type="required"
-versionRange="[26.3.0.98]"
+versionRange="[26.3.0.98,26.3.0.102]"
 ordering="NONE"
 side="BOTH"
 [[dependencies.hexoverpowered]]

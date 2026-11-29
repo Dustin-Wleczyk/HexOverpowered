@@ -17,6 +17,7 @@
     "accessor.AccessorMishap",
     "circle.AmethystCircle",
     "hexcellular.ExecutableProperty",
+    "hexal.NexusInteraction",
     "personal_mana.MixinManaFetcher",
     "personal_mana.MixinManaRegen",
     "personal_mana.MixinPlayerMediaHolderCache"
