@@ -1,3 +1,0 @@
-# External JAR ref:
-
-- hexal
